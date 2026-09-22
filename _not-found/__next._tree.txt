@@ -1,2 +1,2 @@
-:HL["/ytyan.github.io/_next/static/chunks/0q4h9rrau07q6.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"BsBzsLh_dJwrFVzJIRMXo"}
+:HL["/ytyan.github.io/_next/static/chunks/0_637n0-6p0rh.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"/_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"-pGTO2ldKs21w3DIY7Loe"}
