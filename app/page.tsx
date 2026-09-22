@@ -26,7 +26,7 @@ const copy = {
     publicationsTitle: 'Research',
     publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Under Submission' }],
     educationTitle: 'Education',
-    footer: 'Last updated 2026-09-17 · Designed for ytyan.github.io',
+    footer: 'Last updated 2026-09-22 · Designed for ytyan.github.io',
     interests: [
       'Large language models and intelligent agents',
       'Brain-computer interfaces and EEG analysis',
@@ -54,19 +54,23 @@ const copy = {
       },
       {
         title:
-          'PsyEvo: Test-Time Personalization and Self-Evolution for Multi-Session Counseling',
+          'PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time',
         authors: '',
         venue: 'ICLR 2027, under submission',
         status: 'submitted',
         role: 'Co-first Author',
-        image: '/assets/psyevo-test-time-learning.png?v=20260917b',
-        alt: 'PsyEvo test-time learning: within-session counseling and between-session HBSP, population LiPO, and SOCA updates',
+        image: '/assets/psyevo-framework-v4-0918.svg',
+        alt: 'PsyEvo framework: counseling and self-evolution',
+        figures: [
+          { src: '/assets/psyevo-static-vs-testtime-v4-0918.svg', alt: 'Static deployment vs. test-time learning' },
+          { src: '/assets/psyevo-framework-v4-0918.svg', alt: 'PsyEvo framework: counseling and self-evolution' },
+        ],
         links: [],
         summary:
-          "Overview: For multi-session counseling, a frozen base model combines personalized counseling-skill selection with cross-client response-strategy learning, learning which intervention suits each person and how to respond more effectively.",
+          "Overview: PsyEvo is a personalized counseling agent that self-evolves at test time. Over a frozen backbone, it maintains a private skill posterior for each client and improves a shared response adapter from cross-client experience, learning both which intervention to apply and how to express it.",
         highlights: [
-          "Contributions: (1) HBSP combines shared state-skill values with client-specific posteriors for skill selection through posterior sampling, updating individual values from client outcomes along realized sessions. (2) LiPO aggregates cross-client candidate-response rankings to update a shared lightweight adapter between sessions. (3) SOCA uses relative comparison and consistency checking to address compressed self-scores, using candidate preferences for response optimization and discounted ordinal credit along realized trajectories for skill learning, while distinguishing response quality from client outcomes. Subsequent clients benefit from improvements to the shared policy while retaining their own skill biases.",
-          "Results: PsyEvo achieves SOTA on PsychEval and MusPsy for multi-session counseling, with an overall score of 7.675 and a mean working-alliance score of 4.5850. SOCA achieves SOTA on SummEval for summary-quality evaluation, with a mean Spearman correlation of 0.508.",
+          "Contributions: (1) HBSP personalizes skill selection through posterior sampling over a fixed shared value table and a client-private posterior updated from session feedback. (2) LiPO learns a shared lightweight response adapter from client-balanced preference evidence between sessions; the adapter version remains fixed within each session. (3) SOCA constructs candidate preferences through comparisons that agree under both presentation orders and assigns discounted ordinal credit along realized session trajectories, supplying distinct learning signals for response optimization and skill learning.",
+          "Results: PsyEvo scores 7.675 Overall on PsychEval and 4.639 in mean working alliance on MusPsy, exceeding the baselines reported in the paper. SOCA achieves a mean Spearman correlation of 0.508 with human judgments on SummEval. With the shared adapter frozen, non-parametric adaptation retains 75.6% of the observed gain over the frozen backbone; parameter updates add a further 0.158 Overall.",
         ],
       },
       {
@@ -111,7 +115,7 @@ const copy = {
     publicationsTitle: '科研成果',
     publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }],
     educationTitle: '教育经历',
-    footer: '最近更新 2026-09-17 · Designed for ytyan.github.io',
+    footer: '最近更新 2026-09-22 · Designed for ytyan.github.io',
     interests: [
       '大语言模型与智能体',
       '脑机接口与 EEG 信号分析',
@@ -139,19 +143,23 @@ const copy = {
       },
       {
         title:
-          'PsyEvo：面向多会谈心理咨询的测试时个性化与自进化 Agent / PsyEvo: Test-Time Personalization and Self-Evolution for Multi-Session Counseling',
+          'PsyEvo：在测试时自进化的个性化心理咨询智能体 / PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time',
         authors: '',
         venue: 'ICLR 2027（在投）',
         status: 'submitted',
         role: '共同第一作者',
-        image: '/assets/psyevo-test-time-learning.png?v=20260917b',
-        alt: 'PsyEvo 测试时学习：会谈内咨询与会谈间 HBSP、群体 LiPO、SOCA 更新',
+        image: '/assets/psyevo-framework-v4-0918.svg',
+        alt: 'PsyEvo 框架：会谈内咨询与会谈间自进化',
+        figures: [
+          { src: '/assets/psyevo-static-vs-testtime-v4-0918.svg', alt: '静态部署与测试时学习对比' },
+          { src: '/assets/psyevo-framework-v4-0918.svg', alt: 'PsyEvo 框架：会谈内咨询与会谈间自进化' },
+        ],
         links: [],
         summary:
-          "内容概述：面向多会谈心理咨询，在冻结基础模型上结合个体咨询技能选择与跨来访者的回应策略学习，使 Agent 在持续交互中学习“对这个人选择什么干预”与“如何更好地回应”。",
+          "内容概述：PsyEvo 是在测试时自进化的个性化心理咨询智能体。在冻结基础模型上，为每位来访者维护独立的技能后验，并利用跨来访者经验改进共享回应适配器，同时学习“选择什么干预”与“如何表达干预”。",
         highlights: [
-          "创新点：1. HBSP：结合共享状态—技能价值与来访者专属后验，通过后验采样选择技能，依据已发生会谈中的来访者结果更新个体价值。2. LiPO：汇集跨来访者的候选回复排序，在会谈间更新共享轻量适配器。3. SOCA：通过相对比较与一致性核验缓解自评分数压缩，将候选偏好用于回应优化，将真实轨迹上的折扣序数信用用于技能学习，区分回复质量与来访者结果两类信号。后续来访者可受益于共享策略的持续改进，同时保留各自独立的技能偏置。",
-          "效果：PsyEvo 在 PsychEval 和 MusPsy 多会谈心理咨询任务上达到 SOTA，综合均分和工作同盟均分分别为 7.675、4.5850；SOCA 在 SummEval 摘要质量评估任务上达到 SOTA，平均 Spearman 相关系数为 0.508。",
+          "创新点：1. HBSP：基于固定共享价值表与来访者专属后验进行后验采样，依据会谈反馈更新个体后验，实现个性化技能选择。2. LiPO：对跨来访者的偏好证据进行来访者均衡学习，在会谈间更新共享轻量回应适配器，同一会谈内保持适配器版本固定。3. SOCA：通过两种呈现顺序下一致的相对比较构造候选偏好，并沿已发生的会谈轨迹传播折扣序数信用，分别为回应优化与技能学习提供信号。",
+          "效果：PsychEval 综合均分为 7.675，MusPsy 工作同盟均分为 4.639，超过论文所报告的基线；SOCA 在 SummEval 上与人工评价的平均 Spearman 相关系数为 0.508。冻结共享适配器后，非参数适应仍保留相对冻结基座总增益的 75.6%，参数更新进一步贡献 0.158 的综合分数提升。",
         ],
       },
       {
@@ -272,21 +280,22 @@ export default function Home() {
                   <h4 className="publication-group-title">{group.label}</h4>
                   {t.publications.filter((paper) => paper.status === group.status).map((paper) => (
                 <article className="publication" key={paper.title}>
-                  <div className="thumb-wrap">
-                    <button
-                      aria-label={`Open image: ${paper.title}`}
-                      className="image-button"
-                      onClick={() =>
-                        setPreview({
-                          alt: paper.alt,
-                          src: localHref(paper.image),
-                          title: paper.title,
-                        })
-                      }
-                      type="button"
-                    >
-                      <img src={localHref(paper.image)} alt={paper.alt} />
-                    </button>
+                  <div className={paper.figures ? 'publication-figures' : undefined}>
+                    {(paper.figures ?? [{ src: paper.image, alt: paper.alt }]).map((figure) => (
+                      <figure className="publication-figure" key={figure.src}>
+                        <div className="thumb-wrap">
+                          <button
+                            aria-label={`${lang === 'zh' ? '放大图片' : 'Open image'}: ${figure.alt}`}
+                            className="image-button"
+                            onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt })}
+                            type="button"
+                          >
+                            <img src={localHref(figure.src)} alt={figure.alt} />
+                          </button>
+                        </div>
+                        {paper.figures ? <figcaption>{figure.alt}</figcaption> : null}
+                      </figure>
+                    ))}
                   </div>
                   <div>
                     <div className="pub-meta">

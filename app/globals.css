@@ -525,3 +525,9 @@ footer {
 
 .publication-group-title { margin: 0 0 18px; padding-bottom: 10px; border-bottom: 1px solid var(--line); font-size: 1.12rem; }
 .publication-group .publication + .publication { margin-top: 28px; }
+
+.publication-figure { margin: 0; }
+.publication-figures { display: grid; gap: 16px; }
+.publication-figures .thumb-wrap { aspect-ratio: auto; }
+.publication-figures .thumb-wrap img { height: auto; }
+.publication-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 0.76rem; line-height: 1.45; }
