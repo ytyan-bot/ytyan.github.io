@@ -546,27 +546,6 @@ footer {
 .publication .pub-meta { min-height: 25px; }
 #crisis-benchmark .thumb-wrap img { aspect-ratio: 19 / 9; }
 
-#psyevo figcaption a,
-.image-modal figcaption a {
-  display: inline-block;
-  font-weight: 600;
-  white-space: nowrap;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-}
-
-#psyevo figcaption a {
-  display: block;
-  width: fit-content;
-  margin-top: 4px;
-  font-size: .85rem;
-}
-
-.image-modal figcaption a {
-  margin-inline-start: 12px;
-  color: inherit;
-}
-
 /* Reserve the diagram space before deferred images arrive, including deep links. */
 #psyevo figure:first-child img { aspect-ratio: 1530.456 / 705.471087; }
 #psyevo figure:nth-child(2) img { aspect-ratio: 1530.8 / 572.557844; }

@@ -7,7 +7,6 @@ type ImagePreview = {
   alt: string;
   src: string;
   title: string;
-  pdf?: string;
 };
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
@@ -16,11 +15,9 @@ const localHref = (href: string) =>
 
 const psyEvoComparison = {
   src: '/papers/psyevo/fig1_static_vs_testtime.svg',
-  pdf: '/papers/psyevo/fig1_static_vs_testtime.pdf',
 };
 const psyEvoFramework = {
   src: '/papers/psyevo/fig2_psyevo_framework.svg',
-  pdf: '/papers/psyevo/fig2_psyevo_framework.pdf',
 };
 const crisisFigure = {
   zh: '/assets/crisis-recognition-turn-f1.png',
@@ -32,9 +29,9 @@ const copy = {
     role: 'M.S. Student · University of Science and Technology of China',
     nav: ['Bio', 'Publications', 'Education'],
     languageLabel: 'Language',
-    eyebrow: 'Brain–Computer Interfaces · EEG · Affective Computing',
-    headline: 'Understanding emotion and cognition through EEG',
-    bio: "I am a master’s student in Software Engineering at the University of Science and Technology of China. For my PhD, I hope to study brain–computer interfaces for emotion and cognition. I am particularly interested in how EEG can reveal changes in a person’s mood and attention when their words and behavior remain similar.",
+    eyebrow: 'Brain–Computer Interfaces · Physiological Signals · Affective Computing',
+    headline: 'Understanding emotion and cognition through human physiological signals',
+    bio: "I am a master’s student in Software Engineering at the University of Science and Technology of China. For my PhD, I hope to study brain–computer interfaces for emotion and cognition. I am particularly interested in how physiological signals can reveal changes in a person’s mood and attention when their words and behavior remain similar.",
     background: 'In my research, I have combined EEG and video to detect epileptiform discharges across patients and developed personalized counseling agents. These projects sparked my interest in how models can distinguish stable differences between people from changes within the same person over time.',
     researchInterests: 'Research Interests',
     fields: ['Overview', 'Methods', 'Results'],
@@ -42,10 +39,10 @@ const copy = {
     publicationsTitle: 'Research',
     publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Submitted Manuscripts' }, { status: 'future', label: 'Future Work' }],
     educationTitle: 'Education',
-    footer: 'Last updated 2026-12-16 · Designed for ytyan.github.io',
+    footer: 'Last updated 2026-12-17 · Designed for ytyan.github.io',
     interests: [
       'Affective and cognitive brain–computer interfaces',
-      'Emotion recognition and attention decoding from EEG and behavior',
+      'Emotion recognition and attention decoding from physiological signals',
       'Cross-subject and cross-session adaptation for personalized models',
     ],
     publications: [
@@ -115,7 +112,7 @@ const copy = {
         role: '',
         image: crisisFigure.en,
         alt: 'Item counts across 11 categories and per-class F1 scores for seven models on single turns. The highest macro-F1 was 95.71%.',
-        links: [{ label: 'Open full chart (SVG)', href: crisisFigure.en }],
+        links: [],
         summary: 'This benchmark evaluates how well language models recognize signs of crisis over multiple turns of a counseling conversation and adapt their responses as risk changes.',
         highlights: [
           'The benchmark covers 815 individual turns and 356 multi-turn excerpts across 11 categories. Of the seven models tested on individual turns, Gemini 4 Carbon achieved the highest macro-F1 at 95.71%.',
@@ -140,9 +137,9 @@ const copy = {
     role: '中国科学技术大学 · 软件工程硕士研究生',
     nav: ['简介', '论文', '教育'],
     languageLabel: '语言',
-    eyebrow: '脑机接口 · 脑电信号 · 情感计算',
-    headline: '从脑电信号理解情绪与认知',
-    bio: '我是中国科学技术大学软件工程硕士研究生，希望在博士阶段研究情绪与认知脑机接口。我尤其想了解，当一个人的言语和外在行为相似时，脑电信号能否帮助我们察觉其情绪和注意状态的变化。',
+    eyebrow: '脑机接口 · 人体信号 · 情感计算',
+    headline: '从人体信号理解情绪与认知',
+    bio: '我是中国科学技术大学软件工程硕士研究生，希望在博士阶段研究情绪与认知脑机接口。我尤其想了解，当一个人的言语和外在行为相似时，人体信号能否帮助我们察觉其情绪和注意状态的变化。',
     background: '我曾结合脑电和视频检测不同患者的癫痫样放电，也参与了个性化心理咨询智能体的研究。这些经历让我开始思考如何让模型区分稳定的个体差异与同一个人随时间发生的状态变化。',
     researchInterests: '研究兴趣',
     fields: ['内容概述', '研究方法', '实验结果'],
@@ -150,10 +147,10 @@ const copy = {
     publicationsTitle: '科研成果',
     publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }, { status: 'future', label: '未来工作' }],
     educationTitle: '教育经历',
-    footer: '最近更新 2026-12-16 · Designed for ytyan.github.io',
+    footer: '最近更新 2026-12-17 · Designed for ytyan.github.io',
     interests: [
       '情绪与认知脑机接口',
-      '结合脑电与行为信号的情绪识别和注意状态解码',
+      '基于人体信号的情绪识别与注意状态解码',
       '跨被试、跨时段的模型适配与个性化建模',
     ],
     publications: [
@@ -223,7 +220,7 @@ const copy = {
         role: '',
         image: crisisFigure.zh,
         alt: '左图为 11 类题目的数量分布，右图为 7 个模型在单句危机识别任务上的分类 F1，最高 Macro-F1 为 95.71%。',
-        links: [{ label: '查看高清原图（PNG）', href: crisisFigure.zh }],
+        links: [],
         summary: '评估大模型在多轮咨询中识别危机、调整干预策略的能力。',
         highlights: [
           '评测集包含 815 道单句题（Turn）和 356 道多轮片段题（Chunk），共 11 个类别。参加单句评测的 7 个模型中，Gemini 4 Carbon 的 Macro-F1 最高，达到 95.71%。',
@@ -249,7 +246,6 @@ const copy = {
 export default function Homepage({ lang }: { lang: Lang }) {
   const [preview, setPreview] = useState<ImagePreview | null>(null);
   const t = copy[lang];
-  const pdfLabel = lang === 'zh' ? '查看矢量 PDF' : 'View vector PDF';
 
   useEffect(() => {
     if (!preview) {
@@ -336,25 +332,19 @@ export default function Homepage({ lang }: { lang: Lang }) {
                   id={paper.status === 'future' ? 'crisis-benchmark' : paper.image === psyEvoFramework.src ? 'psyevo' : undefined}
                 >
                   <div className={paper.figures ? 'publication-figures' : undefined}>
-                    {(paper.figures ?? [{ src: paper.image, alt: paper.alt, pdf: undefined }]).map((figure) => (
+                    {(paper.figures ?? [{ src: paper.image, alt: paper.alt }]).map((figure) => (
                       <figure className="publication-figure" key={figure.src}>
                         <div className="thumb-wrap">
                           <button
                             aria-label={`${lang === 'zh' ? '放大图片' : 'Open image'}: ${figure.alt}`}
                             className="image-button"
-                            onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt, pdf: figure.pdf })}
+                            onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt })}
                             type="button"
                           >
                             <img src={localHref(figure.src)} alt={figure.alt} loading="lazy" decoding="async" />
                           </button>
                         </div>
-                        {figure.pdf ? (
-                          <figcaption>
-                            {figure.alt}
-                            <a href={localHref(figure.pdf)} target="_blank" rel="noopener noreferrer"
-                               aria-label={`${figure.alt} · ${pdfLabel}`}>{pdfLabel} ↗</a>
-                          </figcaption>
-                        ) : null}
+                        {paper.figures ? <figcaption>{figure.alt}</figcaption> : null}
                       </figure>
                     ))}
                   </div>
@@ -440,16 +430,7 @@ export default function Homepage({ lang }: { lang: Lang }) {
           </button>
           <figure onClick={(event) => event.stopPropagation()}>
             <img src={preview.src} alt={preview.alt} />
-            <figcaption>
-              {preview.title}
-              {preview.pdf ? (
-                <a href={localHref(preview.pdf)} target="_blank" rel="noopener noreferrer">{pdfLabel} ↗</a>
-              ) : preview.src === localHref(crisisFigure[lang]) ? (
-                <a href={preview.src} target="_blank" rel="noopener noreferrer">
-                  {lang === 'zh' ? '查看高清原图' : 'Open full image'} ↗
-                </a>
-              ) : null}
-            </figcaption>
+            <figcaption>{preview.title}</figcaption>
           </figure>
         </div>
       ) : null}

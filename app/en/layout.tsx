@@ -3,7 +3,7 @@ import SiteLayout from '../site-layout';
 
 export const metadata: Metadata = {
   title: 'Yuting Yan',
-  description: 'Yuting Yan, M.S. student at USTC, interested in affective and cognitive brain–computer interfaces, EEG decoding and multimodal emotion recognition.',
+  description: 'Yuting Yan, M.S. student at USTC, interested in affective and cognitive brain–computer interfaces, physiological signal analysis and multimodal emotion recognition.',
   alternates: {
     languages: {
       'zh-CN': 'https://ytyan-bot.github.io/ytyan.github.io/',
