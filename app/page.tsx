@@ -7,11 +7,22 @@ type ImagePreview = {
   alt: string;
   src: string;
   title: string;
+  pdf?: string;
 };
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 const localHref = (href: string) =>
   href.startsWith('/') ? `${basePath}${href}` : href;
+
+const psyEvoComparison = {
+  src: '/papers/psyevo/fig1_static_vs_testtime.svg',
+  pdf: '/papers/psyevo/fig1_static_vs_testtime.pdf',
+};
+const psyEvoFramework = {
+  src: '/papers/psyevo/fig2_psyevo_framework.svg',
+  pdf: '/papers/psyevo/fig2_psyevo_framework.pdf',
+};
+const crisisFigure = '/assets/crisis-recognition-turn-f1.png';
 
 const copy = {
   en: {
@@ -24,7 +35,7 @@ const copy = {
     bio: "I am a master's student at the University of Science and Technology of China, with research interests in large language model agents and reliable medical AI under cross-subject and cross-domain distribution shifts. My current work includes personalized LLM agents, test-time adaptation, multimodal EEG-video analysis, and medical image segmentation.",
     researchInterests: 'Research Interests',
     publicationsTitle: 'Research',
-    publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Submitted Manuscripts' }],
+    publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Submitted Manuscripts' }, { status: 'future', label: 'Future Work' }],
     educationTitle: 'Education',
     footer: 'Last updated 2026-12-16 · Designed for ytyan.github.io',
     interests: [
@@ -59,11 +70,11 @@ const copy = {
         venue: 'Submitted to ACL',
         status: 'submitted',
         role: 'Co-first Author',
-        image: '/assets/psyevo-framework-v4-0918.svg',
+        image: psyEvoFramework.src,
         alt: 'PsyEvo framework: counseling and self-evolution',
         figures: [
-          { src: '/assets/psyevo-static-vs-testtime-v4-0918.svg', alt: 'Static deployment vs. test-time learning' },
-          { src: '/assets/psyevo-framework-v4-0918.svg', alt: 'PsyEvo framework: counseling and self-evolution' },
+          { ...psyEvoComparison, alt: 'Figure 1 · Static evaluation and test-time evolution' },
+          { ...psyEvoFramework, alt: 'Figure 2 · PsyEvo framework' },
         ],
         links: [],
         summary:
@@ -90,6 +101,21 @@ const copy = {
           "Results: Evaluated on 15 datasets across six medical imaging modalities, improving boundary delineation and structural integrity under heterogeneous acquisition settings while maintaining favorable computational efficiency.",
         ],
       },
+      {
+        title: 'Benchmarking Crisis Recognition and Dynamic Intervention in Multi-Turn Psychological Counseling',
+        authors: '',
+        venue: 'Planned submission to npj Digital Medicine',
+        status: 'future',
+        role: '',
+        image: crisisFigure,
+        alt: 'Item counts across 11 categories and per-class F1 scores for seven models on single turns. The highest macro-F1 was 95.71%.',
+        links: [{ label: 'View full-resolution chart (PNG)', href: crisisFigure }],
+        summary: 'This benchmark evaluates how well language models recognize signs of crisis over multiple turns of a counseling conversation and adapt their responses as risk changes.',
+        highlights: [
+          'The static evaluation covers 815 individual turns and 356 multi-turn excerpts across 11 categories. Of the seven models tested on individual turns, Gemini 4 Carbon achieved the highest macro-F1 at 95.71%.',
+          'The dynamic evaluation uses SAGE to simulate clients. Controlled events change the course of the conversation. A set of 60 behaviorally anchored criteria assesses how models reassess risk, revise safety plans and make referral decisions.',
+        ],
+      },
     ],
     education: [
       {
@@ -113,7 +139,7 @@ const copy = {
     bio: '我目前是中国科学技术大学软件工程硕士研究生，研究兴趣聚焦于大模型智能体，以及跨受试者、跨域分布偏移下的可靠医疗人工智能。近期工作包括个性化大语言模型智能体、测试时自适应、多模态 EEG-视频癫痫样放电检测与医学图像分割。',
     researchInterests: '研究兴趣',
     publicationsTitle: '科研成果',
-    publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }],
+    publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }, { status: 'future', label: '未来工作' }],
     educationTitle: '教育经历',
     footer: '最近更新 2026-12-16 · Designed for ytyan.github.io',
     interests: [
@@ -148,11 +174,11 @@ const copy = {
         venue: 'ACL（在投）',
         status: 'submitted',
         role: '共同第一作者',
-        image: '/assets/psyevo-framework-v4-0918.svg',
+        image: psyEvoFramework.src,
         alt: 'PsyEvo 框架：会谈内咨询与会谈间自进化',
         figures: [
-          { src: '/assets/psyevo-static-vs-testtime-v4-0918.svg', alt: '静态部署与测试时学习对比' },
-          { src: '/assets/psyevo-framework-v4-0918.svg', alt: 'PsyEvo 框架：会谈内咨询与会谈间自进化' },
+          { ...psyEvoComparison, alt: 'Figure 1｜静态评估与测试时演化对比' },
+          { ...psyEvoFramework, alt: 'Figure 2｜PsyEvo 方法框架图' },
         ],
         links: [],
         summary:
@@ -179,6 +205,21 @@ const copy = {
           "效果：在 15 个数据集、6 种医学影像模态上验证，改善异质采集条件下的边界勾画与结构完整性，并保持较好的计算效率。",
         ],
       },
+      {
+        title: '面向多轮心理咨询的危机识别与动态干预评估基准',
+        authors: '',
+        venue: '拟投稿至 npj Digital Medicine',
+        status: 'future',
+        role: '',
+        image: crisisFigure,
+        alt: '左图为 11 类题目的数量分布，右图为 7 个模型在单句危机识别任务上的分类 F1，最高 Macro-F1 为 95.71%。',
+        links: [{ label: '查看高清原图（PNG）', href: crisisFigure }],
+        summary: '评估大语言模型在多轮咨询中识别危机信号并随风险变化调整干预策略的能力。',
+        highlights: [
+          '静态评测集包含 815 道单句题（Turn）和 356 道多轮片段题（Chunk），共 11 个类别。参加单句评测的 7 个模型中，Gemini 4 Carbon 的 Macro-F1 最高，达到 95.71%。',
+          '动态评测使用 SAGE 模拟来访者，在多轮对话中引入受控突发事件。通过 60 项行为锚定评分标准，评估模型如何重新核查风险、调整安全计划和作出转介决策。',
+        ],
+      },
     ],
     education: [
       {
@@ -199,6 +240,7 @@ export default function Home() {
   const [lang, setLang] = useState<Lang>('zh');
   const [preview, setPreview] = useState<ImagePreview | null>(null);
   const t = copy[lang];
+  const pdfLabel = lang === 'zh' ? '查看矢量 PDF' : 'View vector PDF';
 
   useEffect(() => {
     if (!preview) {
@@ -279,27 +321,37 @@ export default function Home() {
                 <div className="publication-group" key={group.status}>
                   <h4 className="publication-group-title">{group.label}</h4>
                   {t.publications.filter((paper) => paper.status === group.status).map((paper) => (
-                <article className="publication" key={paper.title}>
+                <article
+                  className="publication"
+                  key={paper.title}
+                  id={paper.image === crisisFigure ? 'crisis-benchmark' : paper.image === psyEvoFramework.src ? 'psyevo' : undefined}
+                >
                   <div className={paper.figures ? 'publication-figures' : undefined}>
-                    {(paper.figures ?? [{ src: paper.image, alt: paper.alt }]).map((figure) => (
+                    {(paper.figures ?? [{ src: paper.image, alt: paper.alt, pdf: undefined }]).map((figure) => (
                       <figure className="publication-figure" key={figure.src}>
                         <div className="thumb-wrap">
                           <button
                             aria-label={`${lang === 'zh' ? '放大图片' : 'Open image'}: ${figure.alt}`}
                             className="image-button"
-                            onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt })}
+                            onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt, pdf: figure.pdf })}
                             type="button"
                           >
                             <img src={localHref(figure.src)} alt={figure.alt} />
                           </button>
                         </div>
-                        {paper.figures ? <figcaption>{figure.alt}</figcaption> : null}
+                        {figure.pdf ? (
+                          <figcaption>
+                            {figure.alt}
+                            <a href={localHref(figure.pdf)} target="_blank" rel="noopener noreferrer"
+                               aria-label={`${figure.alt} · ${pdfLabel}`}>{pdfLabel} ↗</a>
+                          </figcaption>
+                        ) : null}
                       </figure>
                     ))}
                   </div>
                   <div>
                     <div className="pub-meta">
-                      <span>{paper.role}</span>
+                      {paper.role ? <span>{paper.role}</span> : null}
                       <span>{paper.venue}</span>
                     </div>
                     <h4>{paper.title}</h4>
@@ -365,7 +417,16 @@ export default function Home() {
           </button>
           <figure onClick={(event) => event.stopPropagation()}>
             <img src={preview.src} alt={preview.alt} />
-            <figcaption>{preview.title}</figcaption>
+            <figcaption>
+              {preview.title}
+              {preview.pdf ? (
+                <a href={localHref(preview.pdf)} target="_blank" rel="noopener noreferrer">{pdfLabel} ↗</a>
+              ) : preview.src === localHref(crisisFigure) ? (
+                <a href={preview.src} target="_blank" rel="noopener noreferrer">
+                  {lang === 'zh' ? '查看高清原图' : 'Open full image'} ↗
+                </a>
+              ) : null}
+            </figcaption>
           </figure>
         </div>
       ) : null}

@@ -403,12 +403,13 @@ footer {
   z-index: 1000;
   display: grid;
   place-items: center;
+  grid-template-columns: minmax(0, 1fr);
   padding: 34px;
   background: rgba(20, 22, 20, 0.82);
 }
 
 .image-modal figure {
-  width: min(96vw, 1380px);
+  width: min(100%, 1380px);
   max-height: 92vh;
   margin: 0;
   display: grid;
@@ -417,7 +418,7 @@ footer {
 
 .image-modal img {
   width: 100%;
-  max-height: calc(92vh - 54px);
+  max-height: calc(92vh - 90px);
   display: block;
   object-fit: contain;
   background: #ffffff;
@@ -531,3 +532,51 @@ footer {
 .publication-figures .thumb-wrap { aspect-ratio: auto; }
 .publication-figures .thumb-wrap img { height: auto; }
 .publication-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 0.76rem; line-height: 1.45; }
+
+/* Let the two panels share the full text width so every class label stays visible. */
+#crisis-benchmark {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  scroll-margin-top: 24px;
+}
+
+#crisis-benchmark > :first-child {
+  grid-row: 2;
+}
+
+#crisis-benchmark .thumb-wrap {
+  aspect-ratio: 19 / 9;
+}
+
+#crisis-benchmark .thumb-wrap img {
+  height: auto;
+}
+
+#crisis-benchmark .link-row {
+  margin-top: 8px;
+}
+
+#psyevo {
+  scroll-margin-top: 24px;
+}
+
+#psyevo figcaption a,
+.image-modal figcaption a {
+  display: inline-block;
+  font-weight: 600;
+  white-space: nowrap;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+#psyevo figcaption a {
+  display: block;
+  width: fit-content;
+  margin-top: 4px;
+  font-size: .85rem;
+}
+
+.image-modal figcaption a {
+  margin-inline-start: 12px;
+  color: inherit;
+}
