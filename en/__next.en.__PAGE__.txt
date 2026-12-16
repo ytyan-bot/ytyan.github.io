@@ -1,0 +1,6 @@
+1:"$Sreact.fragment"
+2:I[91233,["/ytyan.github.io/_next/static/chunks/0k6kr~ze-.qya.js","/ytyan.github.io/_next/static/chunks/0wgqnly0h2qqs.js"],"default"]
+3:I[97367,["/ytyan.github.io/_next/static/chunks/0gj~-ki9pl~km.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"lang":"en"}],[["$","script","script-0",{"src":"/ytyan.github.io/_next/static/chunks/0wgqnly0h2qqs.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"dGFw-i-xv6zCRbcpXMFuG"}
+5:null
