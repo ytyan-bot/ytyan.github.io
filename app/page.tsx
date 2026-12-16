@@ -24,9 +24,9 @@ const copy = {
     bio: "I am a master's student at the University of Science and Technology of China, with research interests in large language model agents and reliable medical AI under cross-subject and cross-domain distribution shifts. My current work includes personalized LLM agents, test-time adaptation, multimodal EEG-video analysis, and medical image segmentation.",
     researchInterests: 'Research Interests',
     publicationsTitle: 'Research',
-    publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Under Submission' }],
+    publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Submitted Manuscripts' }],
     educationTitle: 'Education',
-    footer: 'Last updated 2026-09-22 · Designed for ytyan.github.io',
+    footer: 'Last updated 2026-12-16 · Designed for ytyan.github.io',
     interests: [
       'Large language models and intelligent agents',
       'Brain-computer interfaces and EEG analysis',
@@ -49,14 +49,14 @@ const copy = {
         highlights: [
           "Overview: A label-free test-time adaptation framework for cross-patient EEG-video epileptiform-discharge detection, correcting detection rankings and subtype posteriors with model weights frozen.",
           "Contributions: (1) JMTR addresses the inability of order-preserving calibration to improve AUPRC. Standardized, scale-balanced relative band-power and DINOv2 video features form a joint kNN graph; a single anchored update blends original scores with neighborhood averages to re-rank predictions while bounding deviation from the original outputs. (2) DGC measures drift through the L1 distance between predicted target proportions and the training prior, gating between prior alignment via iterative proportional fitting and neighborhood smoothing in log-probability space. Larger drift reduces source-prior constraints and preserves the target class distribution.",
-          "Results: Third place in both NeuroMM-2026 binary and five-class tracks; AUPRC improved from 0.9781 to 0.9937 and five-class weighted-F1 from 0.7772 to 0.7891.",
+          "I placed second in both the binary detection and five-class subtype classification tracks at NeuroMM-2026. AUPRC improved from 0.9781 to 0.9937 and five-class weighted-F1 from 0.7772 to 0.7891.",
         ],
       },
       {
         title:
           'PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time',
         authors: '',
-        venue: 'ICLR 2027, under submission',
+        venue: 'Submitted to ACL',
         status: 'submitted',
         role: 'Co-first Author',
         image: '/assets/psyevo-framework-v4-0918.svg',
@@ -77,7 +77,7 @@ const copy = {
         title:
           'Reparameterizing Mamba via Frequency-Induced Topological Conduction for Medical Image Segmentation under Clinical Acquisition Heterogeneity',
         authors: '',
-        venue: 'AAAI 2027, under submission',
+        venue: 'Submitted to CVPR',
         status: 'submitted',
         role: 'Second Author',
         image: '/assets/topocmamba-preview.png?v=20260826c',
@@ -115,7 +115,7 @@ const copy = {
     publicationsTitle: '科研成果',
     publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }],
     educationTitle: '教育经历',
-    footer: '最近更新 2026-09-22 · Designed for ytyan.github.io',
+    footer: '最近更新 2026-12-16 · Designed for ytyan.github.io',
     interests: [
       '大语言模型与智能体',
       '脑机接口与 EEG 信号分析',
@@ -138,14 +138,14 @@ const copy = {
         highlights: [
           "内容概述：面向跨患者 EEG-视频癫痫样放电检测，设计无需目标标签、不更新模型权重的测试时自适应框架，分别校正检测排序与亚型分类后验。",
           "创新点：1. JMTR：针对保序校准无法改善 AUPRC 的问题，将相对频带功率与 DINOv2 视频特征标准化、尺度平衡后构建联合 kNN 图；融合原始分数与邻域均值，进行单步重排序，限制校正偏离原始预测的幅度。2. DGC：以目标预测分布与训练先验的 L1 距离衡量漂移，在迭代比例拟合的先验对齐与 log 概率空间近邻平滑之间门控加权，漂移较大时减少先验约束、保留目标类别分布。",
-          "效果：NeuroMM-2026 二分类和五分类赛道均获第三名；AUPRC 由 0.9781 提升至 0.9937，五分类 weighted-F1 由 0.7772 提升至 0.7891。",
+          "NeuroMM-2026 二分类检测和五分类亚型识别两个赛道均获第二名。AUPRC 由 0.9781 提升至 0.9937，五分类 weighted-F1 由 0.7772 提升至 0.7891。",
         ],
       },
       {
         title:
           'PsyEvo：在测试时自进化的个性化心理咨询智能体 / PsyEvo: A Personalized Counseling Agent That Self-Evolves at Test Time',
         authors: '',
-        venue: 'ICLR 2027（在投）',
+        venue: 'ACL（在投）',
         status: 'submitted',
         role: '共同第一作者',
         image: '/assets/psyevo-framework-v4-0918.svg',
@@ -166,7 +166,7 @@ const copy = {
         title:
           'TopoCMamba：面向临床采集异质性的医学图像分割 / Reparameterizing Mamba via Frequency-Induced Topological Conduction for Medical Image Segmentation under Clinical Acquisition Heterogeneity',
         authors: '',
-        venue: 'AAAI 2027（在投）',
+        venue: 'CVPR（在投）',
         status: 'submitted',
         role: '第二作者',
         image: '/assets/topocmamba-preview.png?v=20260826c',
