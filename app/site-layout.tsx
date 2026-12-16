@@ -1,4 +1,3 @@
-import type { Metadata } from 'next';
 import { Geist, Geist_Mono } from 'next/font/google';
 import './globals.css';
 
@@ -12,19 +11,15 @@ const geistMono = Geist_Mono({
   subsets: ['latin'],
 });
 
-export const metadata: Metadata = {
-  title: 'Yuting Yan',
-  description:
-    'Academic homepage of Yuting Yan, M.S. student at USTC working on medical AI, BCI, test-time adaptation, and personalized LLM agents.',
-};
-
-export default function RootLayout({
+export default function SiteLayout({
+  lang,
   children,
 }: Readonly<{
+  lang: 'zh-CN' | 'en';
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang={lang}>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >

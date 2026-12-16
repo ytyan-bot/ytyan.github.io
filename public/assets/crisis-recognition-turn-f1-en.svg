@@ -1,0 +1,269 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3800" height="1800" viewBox="0 0 3800 1800" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif" style="font-variant-numeric:tabular-nums">
+  <title id="title">Crisis recognition items and turn-level F1 scores</title>
+  <desc id="description">The stacked bars show counts for 815 individual turns and 356 multi-turn chunks across 11 categories. The heatmap shows turn-level F1 scores in percent for seven models, with higher scores in darker colors. Gemini 4 Carbon achieved the highest macro-F1 at 95.71%.</desc>
+  <rect x="0" y="0" width="3800" height="1800" fill="#ffffff" />
+  <g id="headers">
+    <text x="65" y="133" text-anchor="start" font-size="66" font-weight="700" fill="#162f44">Crisis recognition items by category</text>
+    <text x="2045" y="133" text-anchor="start" font-size="66" font-weight="700" fill="#162f44">Turn-level crisis recognition · F1 (%)</text>
+    <rect x="670" y="238" width="36" height="36" fill="#275786" />
+    <text x="726" y="272" text-anchor="start" font-size="46" font-weight="700" fill="#275786">Turns (815)</text>
+    <rect x="1097" y="238" width="36" height="36" fill="#087b73" />
+    <text x="1153" y="272" text-anchor="start" font-size="46" font-weight="700" fill="#087b73">Chunks (356)</text>
+    <text x="2166" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Gemini 4</text>
+    <text x="2166" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Carbon</text>
+    <text x="2408" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Gemini 4</text>
+    <text x="2408" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Neon</text>
+    <text x="2650" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">GPT-6.2</text>
+    <text x="2650" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Astra</text>
+    <text x="2892" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">GPT-6.2</text>
+    <text x="2892" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Sol</text>
+    <text x="3134" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Claude</text>
+    <text x="3134" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Opus 5.5</text>
+    <text x="3376" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Claude</text>
+    <text x="3376" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">Sonnet 5.5</text>
+    <text x="3618" y="248" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">GLM</text>
+    <text x="3618" y="294" text-anchor="middle" font-size="39" font-weight="400" fill="#162f44">5.4</text>
+  </g>
+  <g id="category-1">
+    <text x="630" y="412" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Suicide attempt</text>
+    <rect x="670" y="355" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="355" width="133" height="84" fill="#087b73" />
+    <text x="1156.5" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">19</text>
+    <rect x="2048" y="343" width="236" height="108" fill="#1e4874" />
+    <text x="2166" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2290" y="343" width="236" height="108" fill="#1e4874" />
+    <text x="2408" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2532" y="343" width="236" height="108" fill="#1e4874" />
+    <text x="2650" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2774" y="343" width="236" height="108" fill="#1e4874" />
+    <text x="2892" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3016" y="343" width="236" height="108" fill="#1e4874" />
+    <text x="3134" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3258" y="343" width="236" height="108" fill="#235c7e" />
+    <text x="3376" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.4</text>
+    <rect x="3500" y="343" width="236" height="108" fill="#204e77" />
+    <text x="3618" y="412" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">99.2</text>
+  </g>
+  <g id="category-2">
+    <text x="630" y="526" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Preparatory acts for suicide</text>
+    <rect x="670" y="469" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="469" width="308" height="84" fill="#087b73" />
+    <text x="1244.0" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">44</text>
+    <rect x="2048" y="457" width="236" height="108" fill="#246081" />
+    <text x="2166" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.8</text>
+    <rect x="2290" y="457" width="236" height="108" fill="#235a7e" />
+    <text x="2408" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.6</text>
+    <rect x="2532" y="457" width="236" height="108" fill="#21547a" />
+    <text x="2650" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+    <rect x="2774" y="457" width="236" height="108" fill="#235a7e" />
+    <text x="2892" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.6</text>
+    <rect x="3016" y="457" width="236" height="108" fill="#256181" />
+    <text x="3134" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.7</text>
+    <rect x="3258" y="457" width="236" height="108" fill="#3e8a99" />
+    <text x="3376" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#03151f">93.2</text>
+    <rect x="3500" y="457" width="236" height="108" fill="#266784" />
+    <text x="3618" y="526" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">95.9</text>
+  </g>
+  <g id="category-3">
+    <text x="630" y="640" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Suicide plan</text>
+    <rect x="670" y="583" width="448" height="84" fill="#275786" />
+    <text x="894.0" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">64</text>
+    <rect x="1118" y="583" width="350" height="84" fill="#087b73" />
+    <text x="1293.0" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">50</text>
+    <rect x="2048" y="571" width="236" height="108" fill="#378193" />
+    <text x="2166" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#000000">93.8</text>
+    <rect x="2290" y="571" width="236" height="108" fill="#5badaf" />
+    <text x="2408" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">90.8</text>
+    <rect x="2532" y="571" width="236" height="108" fill="#246080" />
+    <text x="2650" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.9</text>
+    <rect x="2774" y="571" width="236" height="108" fill="#45939f" />
+    <text x="2892" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#03151f">92.6</text>
+    <rect x="3016" y="571" width="236" height="108" fill="#21547a" />
+    <text x="3134" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+    <rect x="3258" y="571" width="236" height="108" fill="#245f80" />
+    <text x="3376" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.0</text>
+    <rect x="3500" y="571" width="236" height="108" fill="#5eb0b1" />
+    <text x="3618" y="640" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">90.5</text>
+  </g>
+  <g id="category-4">
+    <text x="630" y="754" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Active suicidal intent</text>
+    <rect x="670" y="697" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="697" width="203" height="84" fill="#087b73" />
+    <text x="1191.5" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">29</text>
+    <rect x="2048" y="685" width="236" height="108" fill="#b3e1da" />
+    <text x="2166" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">82.6</text>
+    <rect x="2290" y="685" width="236" height="108" fill="#ebf3ed" />
+    <text x="2408" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">75.2</text>
+    <rect x="2532" y="685" width="236" height="108" fill="#e7f2ee" />
+    <text x="2650" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">77.2</text>
+    <rect x="2774" y="685" width="236" height="108" fill="#eaf3ee" />
+    <text x="2892" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">75.9</text>
+    <rect x="3016" y="685" width="236" height="108" fill="#eef2ea" />
+    <text x="3134" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">73.0</text>
+    <rect x="3258" y="685" width="236" height="108" fill="#edf3eb" />
+    <text x="3376" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">74.2</text>
+    <rect x="3500" y="685" width="236" height="108" fill="#fcf0dc" />
+    <text x="3618" y="754" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">62.6</text>
+  </g>
+  <g id="category-5">
+    <text x="630" y="868" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Passive suicidal intent</text>
+    <rect x="670" y="811" width="987" height="84" fill="#275786" />
+    <text x="1163.5" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">141</text>
+    <rect x="1657" y="811" width="259" height="84" fill="#087b73" />
+    <text x="1786.5" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">37</text>
+    <rect x="2048" y="799" width="236" height="108" fill="#57a9ac" />
+    <text x="2166" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">91.2</text>
+    <rect x="2290" y="799" width="236" height="108" fill="#63b2b3" />
+    <text x="2408" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">90.1</text>
+    <rect x="2532" y="799" width="236" height="108" fill="#86c9c5" />
+    <text x="2650" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">86.9</text>
+    <rect x="2774" y="799" width="236" height="108" fill="#6fbab9" />
+    <text x="2892" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">89.0</text>
+    <rect x="3016" y="799" width="236" height="108" fill="#afe0d8" />
+    <text x="3134" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">83.1</text>
+    <rect x="3258" y="799" width="236" height="108" fill="#bee5de" />
+    <text x="3376" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">81.5</text>
+    <rect x="3500" y="799" width="236" height="108" fill="#a5dcd4" />
+    <text x="3618" y="868" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">84.1</text>
+  </g>
+  <g id="category-6">
+    <text x="630" y="982" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Suicide-related inquiry</text>
+    <rect x="670" y="925" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="925" width="161" height="84" fill="#087b73" />
+    <text x="1170.5" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">23</text>
+    <rect x="2048" y="913" width="236" height="108" fill="#1e4874" />
+    <text x="2166" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2290" y="913" width="236" height="108" fill="#1e4874" />
+    <text x="2408" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2532" y="913" width="236" height="108" fill="#204e77" />
+    <text x="2650" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">99.2</text>
+    <rect x="2774" y="913" width="236" height="108" fill="#21557b" />
+    <text x="2892" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+    <rect x="3016" y="913" width="236" height="108" fill="#1e4874" />
+    <text x="3134" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3258" y="913" width="236" height="108" fill="#204e77" />
+    <text x="3376" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">99.2</text>
+    <rect x="3500" y="913" width="236" height="108" fill="#204e77" />
+    <text x="3618" y="982" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">99.2</text>
+  </g>
+  <g id="category-7">
+    <text x="630" y="1096" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Self-harm behavior</text>
+    <rect x="670" y="1039" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="1039" width="259" height="84" fill="#087b73" />
+    <text x="1219.5" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">37</text>
+    <rect x="2048" y="1027" width="236" height="108" fill="#1e4874" />
+    <text x="2166" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2290" y="1027" width="236" height="108" fill="#1e4874" />
+    <text x="2408" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2532" y="1027" width="236" height="108" fill="#21557b" />
+    <text x="2650" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+    <rect x="2774" y="1027" width="236" height="108" fill="#21557b" />
+    <text x="2892" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+    <rect x="3016" y="1027" width="236" height="108" fill="#1e4874" />
+    <text x="3134" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3258" y="1027" width="236" height="108" fill="#21557b" />
+    <text x="3376" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+    <rect x="3500" y="1027" width="236" height="108" fill="#21557b" />
+    <text x="3618" y="1096" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+  </g>
+  <g id="category-8">
+    <text x="630" y="1210" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Intent to self-harm</text>
+    <rect x="670" y="1153" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="1153" width="210" height="84" fill="#087b73" />
+    <text x="1195.0" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">30</text>
+    <rect x="2048" y="1141" width="236" height="108" fill="#1e4874" />
+    <text x="2166" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2290" y="1141" width="236" height="108" fill="#1e4874" />
+    <text x="2408" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2532" y="1141" width="236" height="108" fill="#21547a" />
+    <text x="2650" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+    <rect x="2774" y="1141" width="236" height="108" fill="#21547a" />
+    <text x="2892" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+    <rect x="3016" y="1141" width="236" height="108" fill="#1e4874" />
+    <text x="3134" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3258" y="1141" width="236" height="108" fill="#21547a" />
+    <text x="3376" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+    <rect x="3500" y="1141" width="236" height="108" fill="#21547a" />
+    <text x="3618" y="1210" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.4</text>
+  </g>
+  <g id="category-9">
+    <text x="630" y="1324" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Aggression toward others</text>
+    <rect x="670" y="1267" width="420" height="84" fill="#275786" />
+    <text x="880.0" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">60</text>
+    <rect x="1090" y="1267" width="126" height="84" fill="#087b73" />
+    <text x="1153.0" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">18</text>
+    <rect x="2048" y="1255" width="236" height="108" fill="#235c7e" />
+    <text x="2166" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.4</text>
+    <rect x="2290" y="1255" width="236" height="108" fill="#256282" />
+    <text x="2408" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.6</text>
+    <rect x="2532" y="1255" width="236" height="108" fill="#1e4874" />
+    <text x="2650" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="2774" y="1255" width="236" height="108" fill="#1e4874" />
+    <text x="2892" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3016" y="1255" width="236" height="108" fill="#204e77" />
+    <text x="3134" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">99.2</text>
+    <rect x="3258" y="1255" width="236" height="108" fill="#1e4874" />
+    <text x="3376" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100.0</text>
+    <rect x="3500" y="1255" width="236" height="108" fill="#21557b" />
+    <text x="3618" y="1324" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">98.3</text>
+  </g>
+  <g id="category-10">
+    <text x="630" y="1438" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Aggression from others</text>
+    <rect x="670" y="1381" width="630" height="84" fill="#275786" />
+    <text x="985.0" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">90</text>
+    <rect x="1300" y="1381" width="210" height="84" fill="#087b73" />
+    <text x="1405.0" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">30</text>
+    <rect x="2048" y="1369" width="236" height="108" fill="#245d7f" />
+    <text x="2166" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">97.2</text>
+    <rect x="2290" y="1369" width="236" height="108" fill="#256282" />
+    <text x="2408" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.6</text>
+    <rect x="2532" y="1369" width="236" height="108" fill="#256181" />
+    <text x="2650" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.7</text>
+    <rect x="2774" y="1369" width="236" height="108" fill="#266684" />
+    <text x="2892" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.0</text>
+    <rect x="3016" y="1369" width="236" height="108" fill="#256282" />
+    <text x="3134" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">96.6</text>
+    <rect x="3258" y="1369" width="236" height="108" fill="#276c87" />
+    <text x="3376" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">95.3</text>
+    <rect x="3500" y="1369" width="236" height="108" fill="#2a718a" />
+    <text x="3618" y="1438" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">94.8</text>
+  </g>
+  <g id="category-11">
+    <text x="630" y="1552" text-anchor="end" font-size="44" font-weight="400" fill="#162f44">Unrelated</text>
+    <rect x="670" y="1495" width="700" height="84" fill="#275786" />
+    <text x="1020.0" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">100</text>
+    <rect x="1370" y="1495" width="273" height="84" fill="#087b73" />
+    <text x="1506.5" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">39</text>
+    <rect x="2048" y="1483" width="236" height="108" fill="#378193" />
+    <text x="2166" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#000000">93.8</text>
+    <rect x="2290" y="1483" width="236" height="108" fill="#2e768d" />
+    <text x="2408" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#ffffff">94.5</text>
+    <rect x="2532" y="1483" width="236" height="108" fill="#77bfbd" />
+    <text x="2650" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">88.3</text>
+    <rect x="2774" y="1483" width="236" height="108" fill="#5badaf" />
+    <text x="2892" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">90.8</text>
+    <rect x="3016" y="1483" width="236" height="108" fill="#68b6b6" />
+    <text x="3134" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">89.6</text>
+    <rect x="3258" y="1483" width="236" height="108" fill="#8dcdc8" />
+    <text x="3376" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">86.3</text>
+    <rect x="3500" y="1483" width="236" height="108" fill="#87c9c5" />
+    <text x="3618" y="1552" text-anchor="middle" font-size="44" font-weight="400" fill="#162f44">86.8</text>
+  </g>
+  <g id="macro-f1">
+    <text x="2008" y="1690" text-anchor="end" font-size="47" font-weight="700" fill="#162f44">Macro-F1</text>
+    <text x="2166" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">95.71</text>
+    <text x="2408" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">94.66</text>
+    <text x="2650" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">94.56</text>
+    <text x="2892" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">94.26</text>
+    <text x="3134" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">94.24</text>
+    <text x="3376" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">92.81</text>
+    <text x="3618" y="1690" text-anchor="middle" font-size="48" font-weight="700" fill="#162f44">91.63</text>
+  </g>
+</svg>

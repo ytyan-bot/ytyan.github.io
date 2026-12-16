@@ -22,25 +22,31 @@ const psyEvoFramework = {
   src: '/papers/psyevo/fig2_psyevo_framework.svg',
   pdf: '/papers/psyevo/fig2_psyevo_framework.pdf',
 };
-const crisisFigure = '/assets/crisis-recognition-turn-f1.png';
+const crisisFigure = {
+  zh: '/assets/crisis-recognition-turn-f1.png',
+  en: '/assets/crisis-recognition-turn-f1-en.svg',
+};
 
 const copy = {
   en: {
     role: 'M.S. Student · University of Science and Technology of China',
     nav: ['Bio', 'Publications', 'Education'],
     languageLabel: 'Language',
-    eyebrow: 'Medical AI · BCI · Test-Time Adaptation',
-    headline:
-      'Building adaptive AI systems for patient-specific clinical signals and personalized human-centered interaction.',
-    bio: "I am a master's student at the University of Science and Technology of China, with research interests in large language model agents and reliable medical AI under cross-subject and cross-domain distribution shifts. My current work includes personalized LLM agents, test-time adaptation, multimodal EEG-video analysis, and medical image segmentation.",
+    eyebrow: 'Brain–Computer Interfaces · EEG · Affective Computing',
+    headline: 'Understanding emotion and cognition through EEG',
+    bio: "I am a master’s student in Software Engineering at the University of Science and Technology of China. For my PhD, I hope to study brain–computer interfaces for emotion and cognition. I am particularly interested in how EEG can reveal changes in a person’s mood and attention when their words and behavior remain similar.",
+    background: 'In my research, I have combined EEG and video to detect epileptiform discharges across patients and developed personalized counseling agents. These projects sparked my interest in how models can distinguish stable differences between people from changes within the same person over time.',
     researchInterests: 'Research Interests',
+    fields: ['Overview', 'Methods', 'Results'],
+    futureFields: ['Overview', 'Static evaluation', 'Dynamic evaluation'],
     publicationsTitle: 'Research',
     publicationGroups: [{ status: 'accepted', label: 'Accepted Publications' }, { status: 'submitted', label: 'Submitted Manuscripts' }, { status: 'future', label: 'Future Work' }],
     educationTitle: 'Education',
     footer: 'Last updated 2026-12-16 · Designed for ytyan.github.io',
     interests: [
-      'Large language models and intelligent agents',
-      'Brain-computer interfaces and EEG analysis',
+      'Affective and cognitive brain–computer interfaces',
+      'Emotion recognition and attention decoding from EEG and behavior',
+      'Cross-subject and cross-session adaptation for personalized models',
     ],
     publications: [
       {
@@ -56,10 +62,10 @@ const copy = {
           { label: 'PDF', href: '/papers/acmmm-2026-metric-aware-tta.pdf' },
         ],
         summary:
-          "Project source: Motivated by an interest in BCI, entered the NeuroMM-2026 Multimodal Epileptiform-Discharge Detection Challenge as an individual participant. Independently designed the algorithms, implemented the proposed methods, and conducted experimental validation.",
+          "Motivated by an interest in BCI, entered the NeuroMM-2026 Multimodal Epileptiform-Discharge Detection Challenge as an individual participant. Independently designed the algorithms, implemented the proposed methods, and conducted experimental validation.",
         highlights: [
-          "Overview: A label-free test-time adaptation framework for cross-patient EEG-video epileptiform-discharge detection, correcting detection rankings and subtype posteriors with model weights frozen.",
-          "Contributions: (1) JMTR addresses the inability of order-preserving calibration to improve AUPRC. Standardized, scale-balanced relative band-power and DINOv2 video features form a joint kNN graph; a single anchored update blends original scores with neighborhood averages to re-rank predictions while bounding deviation from the original outputs. (2) DGC measures drift through the L1 distance between predicted target proportions and the training prior, gating between prior alignment via iterative proportional fitting and neighborhood smoothing in log-probability space. Larger drift reduces source-prior constraints and preserves the target class distribution.",
+          "A label-free test-time adaptation framework for cross-patient EEG-video epileptiform-discharge detection, correcting detection rankings and subtype posteriors with model weights frozen.",
+          "(1) JMTR addresses the inability of order-preserving calibration to improve AUPRC. Standardized, scale-balanced relative band-power and DINOv2 video features form a joint kNN graph; a single anchored update blends original scores with neighborhood averages to re-rank predictions while bounding deviation from the original outputs. (2) DGC measures drift through the L1 distance between predicted target proportions and the training prior, gating between prior alignment via iterative proportional fitting and neighborhood smoothing in log-probability space. Larger drift reduces source-prior constraints and preserves the target class distribution.",
           "I placed second in both the binary detection and five-class subtype classification tracks at NeuroMM-2026. AUPRC improved from 0.9781 to 0.9937 and five-class weighted-F1 from 0.7772 to 0.7891.",
         ],
       },
@@ -78,10 +84,10 @@ const copy = {
         ],
         links: [],
         summary:
-          "Overview: PsyEvo is a personalized counseling agent that self-evolves at test time. Over a frozen backbone, it maintains a private skill posterior for each client and improves a shared response adapter from cross-client experience, learning both which intervention to apply and how to express it.",
+          "PsyEvo is a personalized counseling agent that self-evolves at test time. Over a frozen backbone, it maintains a private skill posterior for each client and improves a shared response adapter from cross-client experience, learning both which intervention to apply and how to express it.",
         highlights: [
-          "Contributions: (1) HBSP personalizes skill selection through posterior sampling over a fixed shared value table and a client-private posterior updated from session feedback. (2) LiPO learns a shared lightweight response adapter from client-balanced preference evidence between sessions; the adapter version remains fixed within each session. (3) SOCA constructs candidate preferences through comparisons that agree under both presentation orders and assigns discounted ordinal credit along realized session trajectories, supplying distinct learning signals for response optimization and skill learning.",
-          "Results: PsyEvo scores 7.675 Overall on PsychEval and 4.639 in mean working alliance on MusPsy, exceeding the baselines reported in the paper. SOCA achieves a mean Spearman correlation of 0.508 with human judgments on SummEval. With the shared adapter frozen, non-parametric adaptation retains 75.6% of the observed gain over the frozen backbone; parameter updates add a further 0.158 Overall.",
+          "(1) HBSP personalizes skill selection through posterior sampling over a fixed shared value table and a client-private posterior updated from session feedback. (2) LiPO learns a shared lightweight response adapter from client-balanced preference evidence between sessions; the adapter version remains fixed within each session. (3) SOCA constructs candidate preferences through comparisons that agree under both presentation orders and assigns discounted ordinal credit along realized session trajectories, supplying distinct learning signals for response optimization and skill learning.",
+          "PsyEvo scores 7.675 Overall on PsychEval and 4.639 in mean working alliance on MusPsy, exceeding the baselines reported in the paper. SOCA achieves a mean Spearman correlation of 0.508 with human judgments on SummEval. With the shared adapter frozen, non-parametric adaptation retains 75.6% of the observed gain over the frozen backbone; parameter updates add a further 0.158 Overall.",
         ],
       },
       {
@@ -95,10 +101,10 @@ const copy = {
         alt: 'TopoCMamba paper preview',
         links: [],
         summary:
-          "Overview: Unseen-domain medical image segmentation under distribution shifts caused by heterogeneous clinical acquisition, focusing on state mixing when Mamba scans cross anatomical boundaries.",
+          "Unseen-domain medical image segmentation under distribution shifts caused by heterogeneous clinical acquisition, focusing on state mixing when Mamba scans cross anatomical boundaries.",
         highlights: [
-          "Contributions: Contributed to the Frequency-Topology Conductance Field (FTCF) and Conductance-Gated State Scan (CGSS), combining low-frequency structure and high-frequency boundary information to strengthen within-structure propagation and suppress cross-boundary mixing. Joint modeling of regions, boundaries, and local affinities compensates for structural detail lost during decoding.",
-          "Results: Evaluated on 15 datasets across six medical imaging modalities, improving boundary delineation and structural integrity under heterogeneous acquisition settings while maintaining favorable computational efficiency.",
+          "Contributed to the Frequency-Topology Conductance Field (FTCF) and Conductance-Gated State Scan (CGSS), combining low-frequency structure and high-frequency boundary information to strengthen within-structure propagation and suppress cross-boundary mixing. Joint modeling of regions, boundaries, and local affinities compensates for structural detail lost during decoding.",
+          "Evaluated on 15 datasets across six medical imaging modalities, improving boundary delineation and structural integrity under heterogeneous acquisition settings while maintaining favorable computational efficiency.",
         ],
       },
       {
@@ -107,13 +113,13 @@ const copy = {
         venue: 'Planned submission to npj Digital Medicine',
         status: 'future',
         role: '',
-        image: crisisFigure,
+        image: crisisFigure.en,
         alt: 'Item counts across 11 categories and per-class F1 scores for seven models on single turns. The highest macro-F1 was 95.71%.',
-        links: [{ label: 'View full-resolution chart (PNG)', href: crisisFigure }],
+        links: [{ label: 'Open full chart (SVG)', href: crisisFigure.en }],
         summary: 'This benchmark evaluates how well language models recognize signs of crisis over multiple turns of a counseling conversation and adapt their responses as risk changes.',
         highlights: [
-          'The static evaluation covers 815 individual turns and 356 multi-turn excerpts across 11 categories. Of the seven models tested on individual turns, Gemini 4 Carbon achieved the highest macro-F1 at 95.71%.',
-          'The dynamic evaluation uses SAGE to simulate clients. Controlled events change the course of the conversation. A set of 60 behaviorally anchored criteria assesses how models reassess risk, revise safety plans and make referral decisions.',
+          'The benchmark covers 815 individual turns and 356 multi-turn excerpts across 11 categories. Of the seven models tested on individual turns, Gemini 4 Carbon achieved the highest macro-F1 at 95.71%.',
+          'SAGE simulates clients in multi-turn conversations. Controlled events change the course of the conversation. A set of 60 behaviorally anchored criteria assesses how models reassess risk, revise safety plans and make referral decisions.',
         ],
       },
     ],
@@ -134,17 +140,21 @@ const copy = {
     role: '中国科学技术大学 · 软件工程硕士研究生',
     nav: ['简介', '论文', '教育'],
     languageLabel: '语言',
-    eyebrow: '医疗人工智能 · 脑机接口 · 测试时自适应',
-    headline: '面向个体差异，构建可在部署后持续适配的可靠智能系统。',
-    bio: '我目前是中国科学技术大学软件工程硕士研究生，研究兴趣聚焦于大模型智能体，以及跨受试者、跨域分布偏移下的可靠医疗人工智能。近期工作包括个性化大语言模型智能体、测试时自适应、多模态 EEG-视频癫痫样放电检测与医学图像分割。',
+    eyebrow: '脑机接口 · 脑电信号 · 情感计算',
+    headline: '从脑电信号理解情绪与认知',
+    bio: '我是中国科学技术大学软件工程硕士研究生，希望在博士阶段研究情绪与认知脑机接口。我尤其想了解，当一个人的言语和外在行为相似时，脑电信号能否帮助我们察觉其情绪和注意状态的变化。',
+    background: '我曾结合脑电和视频检测不同患者的癫痫样放电，也参与了个性化心理咨询智能体的研究。这些经历让我开始思考如何让模型区分稳定的个体差异与同一个人随时间发生的状态变化。',
     researchInterests: '研究兴趣',
+    fields: ['内容概述', '研究方法', '实验结果'],
+    futureFields: ['内容概述', '静态评测', '动态评测'],
     publicationsTitle: '科研成果',
     publicationGroups: [{ status: 'accepted', label: '已录用论文' }, { status: 'submitted', label: '在投论文' }, { status: 'future', label: '未来工作' }],
     educationTitle: '教育经历',
     footer: '最近更新 2026-12-16 · Designed for ytyan.github.io',
     interests: [
-      '大语言模型与智能体',
-      '脑机接口与 EEG 信号分析',
+      '情绪与认知脑机接口',
+      '结合脑电与行为信号的情绪识别和注意状态解码',
+      '跨被试、跨时段的模型适配与个性化建模',
     ],
     publications: [
       {
@@ -160,10 +170,10 @@ const copy = {
           { label: 'PDF', href: '/papers/acmmm-2026-metric-aware-tta.pdf' },
         ],
         summary:
-          "课题来源：出于对 BCI 的兴趣，以个人身份参加 NeuroMM-2026 多模态癫痫样放电检测挑战赛，独立完成算法设计、创新方法实现与实验验证。",
+          "出于对 BCI 的兴趣，以个人身份参加 NeuroMM-2026 多模态癫痫样放电检测挑战赛，独立完成算法设计、创新方法实现与实验验证。",
         highlights: [
-          "内容概述：面向跨患者 EEG-视频癫痫样放电检测，设计无需目标标签、不更新模型权重的测试时自适应框架，分别校正检测排序与亚型分类后验。",
-          "创新点：1. JMTR：针对保序校准无法改善 AUPRC 的问题，将相对频带功率与 DINOv2 视频特征标准化、尺度平衡后构建联合 kNN 图；融合原始分数与邻域均值，进行单步重排序，限制校正偏离原始预测的幅度。2. DGC：以目标预测分布与训练先验的 L1 距离衡量漂移，在迭代比例拟合的先验对齐与 log 概率空间近邻平滑之间门控加权，漂移较大时减少先验约束、保留目标类别分布。",
+          "面向跨患者 EEG-视频癫痫样放电检测，设计无需目标标签、不更新模型权重的测试时自适应框架，分别校正检测排序与亚型分类后验。",
+          "1. JMTR：针对保序校准无法改善 AUPRC 的问题，将相对频带功率与 DINOv2 视频特征标准化、尺度平衡后构建联合 kNN 图；融合原始分数与邻域均值，进行单步重排序，限制校正偏离原始预测的幅度。2. DGC：以目标预测分布与训练先验的 L1 距离衡量漂移，在迭代比例拟合的先验对齐与 log 概率空间近邻平滑之间门控加权，漂移较大时减少先验约束、保留目标类别分布。",
           "NeuroMM-2026 二分类检测和五分类亚型识别两个赛道均获第二名。AUPRC 由 0.9781 提升至 0.9937，五分类 weighted-F1 由 0.7772 提升至 0.7891。",
         ],
       },
@@ -182,10 +192,10 @@ const copy = {
         ],
         links: [],
         summary:
-          "内容概述：PsyEvo 是在测试时自进化的个性化心理咨询智能体。在冻结基础模型上，为每位来访者维护独立的技能后验，并利用跨来访者经验改进共享回应适配器，同时学习“选择什么干预”与“如何表达干预”。",
+          "PsyEvo 是在测试时自进化的个性化心理咨询智能体。在冻结基础模型上，为每位来访者维护独立的技能后验，并利用跨来访者经验改进共享回应适配器，同时学习“选择什么干预”与“如何表达干预”。",
         highlights: [
-          "创新点：1. HBSP：基于固定共享价值表与来访者专属后验进行后验采样，依据会谈反馈更新个体后验，实现个性化技能选择。2. LiPO：对跨来访者的偏好证据进行来访者均衡学习，在会谈间更新共享轻量回应适配器，同一会谈内保持适配器版本固定。3. SOCA：通过两种呈现顺序下一致的相对比较构造候选偏好，并沿已发生的会谈轨迹传播折扣序数信用，分别为回应优化与技能学习提供信号。",
-          "效果：PsychEval 综合均分为 7.675，MusPsy 工作同盟均分为 4.639，超过论文所报告的基线；SOCA 在 SummEval 上与人工评价的平均 Spearman 相关系数为 0.508。冻结共享适配器后，非参数适应仍保留相对冻结基座总增益的 75.6%，参数更新进一步贡献 0.158 的综合分数提升。",
+          "1. HBSP：基于固定共享价值表与来访者专属后验进行后验采样，依据会谈反馈更新个体后验，实现个性化技能选择。2. LiPO：对跨来访者的偏好证据进行来访者均衡学习，在会谈间更新共享轻量回应适配器，同一会谈内保持适配器版本固定。3. SOCA：通过两种呈现顺序下一致的相对比较构造候选偏好，并沿已发生的会谈轨迹传播折扣序数信用，分别为回应优化与技能学习提供信号。",
+          "PsychEval 综合均分为 7.675，MusPsy 工作同盟均分为 4.639，超过论文所报告的基线；SOCA 在 SummEval 上与人工评价的平均 Spearman 相关系数为 0.508。冻结共享适配器后，非参数适应仍保留相对冻结基座总增益的 75.6%，参数更新进一步贡献 0.158 的综合分数提升。",
         ],
       },
       {
@@ -199,25 +209,25 @@ const copy = {
         alt: 'TopoCMamba 论文预览图',
         links: [],
         summary:
-          "内容概述：针对临床采集异质性引起的跨域分布偏移，研究未见域医学图像分割，重点改善 Mamba 扫描跨越解剖边界时的状态混合问题。",
+          "针对临床采集异质性引起的跨域分布偏移，研究未见域医学图像分割，重点改善 Mamba 扫描跨越解剖边界时的状态混合问题。",
         highlights: [
-          "创新点：参与设计频率—拓扑传导场（FTCF）与传导门控状态扫描（CGSS），结合低频结构与高频边界信息调节状态转移，增强结构内传播、抑制跨边界混合；通过区域、边界和局部亲和性联合建模，补偿解码中的结构细节损失。",
-          "效果：在 15 个数据集、6 种医学影像模态上验证，改善异质采集条件下的边界勾画与结构完整性，并保持较好的计算效率。",
+          "参与设计频率—拓扑传导场（FTCF）与传导门控状态扫描（CGSS），结合低频结构与高频边界信息调节状态转移，增强结构内传播、抑制跨边界混合；通过区域、边界和局部亲和性联合建模，补偿解码中的结构细节损失。",
+          "在 15 个数据集、6 种医学影像模态上验证，改善异质采集条件下的边界勾画与结构完整性，并保持较好的计算效率。",
         ],
       },
       {
-        title: '面向多轮心理咨询的危机识别与动态干预评估基准',
+        title: '面向多轮心理咨询的危机识别与动态干预评估基准 / Benchmarking Crisis Recognition and Dynamic Intervention in Multi-Turn Psychological Counseling',
         authors: '',
         venue: '拟投稿至 npj Digital Medicine',
         status: 'future',
         role: '',
-        image: crisisFigure,
+        image: crisisFigure.zh,
         alt: '左图为 11 类题目的数量分布，右图为 7 个模型在单句危机识别任务上的分类 F1，最高 Macro-F1 为 95.71%。',
-        links: [{ label: '查看高清原图（PNG）', href: crisisFigure }],
-        summary: '评估大语言模型在多轮咨询中识别危机信号并随风险变化调整干预策略的能力。',
+        links: [{ label: '查看高清原图（PNG）', href: crisisFigure.zh }],
+        summary: '评估大模型在多轮咨询中识别危机、调整干预策略的能力。',
         highlights: [
-          '静态评测集包含 815 道单句题（Turn）和 356 道多轮片段题（Chunk），共 11 个类别。参加单句评测的 7 个模型中，Gemini 4 Carbon 的 Macro-F1 最高，达到 95.71%。',
-          '动态评测使用 SAGE 模拟来访者，在多轮对话中引入受控突发事件。通过 60 项行为锚定评分标准，评估模型如何重新核查风险、调整安全计划和作出转介决策。',
+          '评测集包含 815 道单句题（Turn）和 356 道多轮片段题（Chunk），共 11 个类别。参加单句评测的 7 个模型中，Gemini 4 Carbon 的 Macro-F1 最高，达到 95.71%。',
+          '使用 SAGE 模拟来访者，在多轮对话中引入受控突发事件。通过 60 项行为锚定评分标准，评估模型如何重新核查风险、调整安全计划和作出转介决策。',
         ],
       },
     ],
@@ -236,8 +246,7 @@ const copy = {
   },
 } satisfies Record<Lang, unknown>;
 
-export default function Home() {
-  const [lang, setLang] = useState<Lang>('zh');
+export default function Homepage({ lang }: { lang: Lang }) {
   const [preview, setPreview] = useState<ImagePreview | null>(null);
   const t = copy[lang];
   const pdfLabel = lang === 'zh' ? '查看矢量 PDF' : 'View vector PDF';
@@ -261,10 +270,10 @@ export default function Home() {
     <main lang={lang}>
       <div className="site-shell">
         <aside className="profile">
-          <div className="avatar" aria-label="Yuting Yan portrait">
+          <div className="avatar" aria-label={lang === 'zh' ? '闫玉婷个人照' : 'Yuting Yan portrait'}>
             <img
               src={`${basePath}/assets/profile.png?v=20260826b`}
-              alt="Yuting Yan"
+              alt={lang === 'zh' ? '闫玉婷' : 'Yuting Yan'}
             />
           </div>
           <h1>Yuting Yan</h1>
@@ -274,24 +283,23 @@ export default function Home() {
             <a href="mailto:ytyan@mail.ustc.edu.cn">ytyan@mail.ustc.edu.cn</a>
           </div>
           <div className="language-switch" aria-label={t.languageLabel}>
-            <button
-              aria-pressed={lang === 'en'}
-              className={lang === 'en' ? 'active' : ''}
-              onClick={() => setLang('en')}
-              type="button"
-            >
-              EN
-            </button>
-            <button
-              aria-pressed={lang === 'zh'}
-              className={lang === 'zh' ? 'active' : ''}
-              onClick={() => setLang('zh')}
-              type="button"
-            >
-              中文
-            </button>
+            {(['en', 'zh'] as const).map((locale) => (
+              <a
+                key={locale}
+                lang={locale}
+                hrefLang={locale}
+                href={localHref(locale === 'en' ? '/en/' : '/')}
+                aria-current={lang === locale ? 'page' : undefined}
+                className={lang === locale ? 'active' : ''}
+                onClick={(event) => {
+                  event.currentTarget.hash = window.location.hash;
+                }}
+              >
+                {locale === 'en' ? 'EN' : '中文'}
+              </a>
+            ))}
           </div>
-          <nav aria-label="Homepage sections">
+          <nav aria-label={lang === 'zh' ? '主页导航' : 'Homepage sections'}>
             <a href="#bio">{t.nav[0]}</a>
             <a href="#publications">{t.nav[1]}</a>
             <a href="#education">{t.nav[2]}</a>
@@ -303,6 +311,7 @@ export default function Home() {
             <p className="eyebrow">{t.eyebrow}</p>
             <h2>{t.headline}</h2>
             <p>{t.bio}</p>
+            <p>{t.background}</p>
           </section>
 
           <section className="section">
@@ -324,7 +333,7 @@ export default function Home() {
                 <article
                   className="publication"
                   key={paper.title}
-                  id={paper.image === crisisFigure ? 'crisis-benchmark' : paper.image === psyEvoFramework.src ? 'psyevo' : undefined}
+                  id={paper.status === 'future' ? 'crisis-benchmark' : paper.image === psyEvoFramework.src ? 'psyevo' : undefined}
                 >
                   <div className={paper.figures ? 'publication-figures' : undefined}>
                     {(paper.figures ?? [{ src: paper.image, alt: paper.alt, pdf: undefined }]).map((figure) => (
@@ -336,7 +345,7 @@ export default function Home() {
                             onClick={() => setPreview({ alt: figure.alt, src: localHref(figure.src), title: figure.alt, pdf: figure.pdf })}
                             type="button"
                           >
-                            <img src={localHref(figure.src)} alt={figure.alt} />
+                            <img src={localHref(figure.src)} alt={figure.alt} loading="lazy" decoding="async" />
                           </button>
                         </div>
                         {figure.pdf ? (
@@ -354,14 +363,28 @@ export default function Home() {
                       {paper.role ? <span>{paper.role}</span> : null}
                       <span>{paper.venue}</span>
                     </div>
-                    <h4>{paper.title}</h4>
+                    <h4>
+                      {paper.title.split(' / ')[0]}
+                      {paper.title.includes(' / ') ? (
+                        <span className="paper-english" lang="en">{paper.title.split(' / ')[1]}</span>
+                      ) : null}
+                    </h4>
                     {paper.authors ? (
                       <p className="authors">{paper.authors}</p>
                     ) : null}
-                    <p>{paper.summary}</p>
+                    <p>
+                      <span className="field-name">{t.fields[0]}</span>
+                      {paper.summary}
+                      {paper.highlights.length === 3 ? ' ' + paper.highlights[0] : null}
+                    </p>
                     <ul>
-                      {paper.highlights.map((item) => (
-                        <li key={item}>{item}</li>
+                      {paper.highlights.slice(-2).map((item, i) => (
+                        <li key={item}>
+                          <span className="field-name">
+                            {(paper.status === 'future' ? t.futureFields : t.fields)[i + 1]}
+                          </span>
+                          {item}
+                        </li>
                       ))}
                     </ul>
                     {paper.links.length > 0 ? (
@@ -408,7 +431,7 @@ export default function Home() {
           role="dialog"
         >
           <button
-            aria-label="Close image preview"
+            aria-label={lang === 'zh' ? '关闭图片预览' : 'Close image preview'}
             className="modal-close"
             onClick={() => setPreview(null)}
             type="button"
@@ -421,7 +444,7 @@ export default function Home() {
               {preview.title}
               {preview.pdf ? (
                 <a href={localHref(preview.pdf)} target="_blank" rel="noopener noreferrer">{pdfLabel} ↗</a>
-              ) : preview.src === localHref(crisisFigure) ? (
+              ) : preview.src === localHref(crisisFigure[lang]) ? (
                 <a href={preview.src} target="_blank" rel="noopener noreferrer">
                   {lang === 'zh' ? '查看高清原图' : 'Open full image'} ↗
                 </a>

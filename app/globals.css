@@ -109,8 +109,10 @@ a:hover {
   border: 1px solid var(--line);
 }
 
-.language-switch button {
-  appearance: none;
+.language-switch a {
+  display: grid;
+  place-items: center;
+  text-decoration: none;
   min-height: 34px;
   border: 0;
   border-right: 1px solid var(--line);
@@ -122,17 +124,17 @@ a:hover {
   line-height: 1;
 }
 
-.language-switch button:last-child {
+.language-switch a:last-child {
   border-right: 0;
 }
 
-.language-switch button.active {
+.language-switch a.active {
   background: #20211f;
   color: #ffffff;
   font-weight: 700;
 }
 
-.language-switch button:focus-visible {
+.language-switch a:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
 }
@@ -169,6 +171,7 @@ nav a {
 }
 
 .hero h2 {
+  text-wrap: balance;
   margin: 0;
   max-width: 780px;
   font-size: clamp(2rem, 4.4vw, 3.55rem);
@@ -182,6 +185,9 @@ nav a {
   color: #494c46;
   font-size: 1.07rem;
 }
+
+.hero p + p { margin-top: 12px; }
+main[lang="zh"] .hero h2 { line-height: 1.24; }
 
 .section {
   padding: 38px 0;
@@ -264,7 +270,6 @@ nav a {
   border: 1px solid rgba(18, 63, 56, 0.12);
   border-radius: 8px;
   background: #fff;
-  aspect-ratio: 4 / 3;
 }
 
 .image-button {
@@ -529,36 +534,17 @@ footer {
 
 .publication-figure { margin: 0; }
 .publication-figures { display: grid; gap: 16px; }
-.publication-figures .thumb-wrap { aspect-ratio: auto; }
-.publication-figures .thumb-wrap img { height: auto; }
 .publication-figure figcaption { margin-top: 6px; color: var(--muted); font-size: 0.76rem; line-height: 1.45; }
 
-/* Let the two panels share the full text width so every class label stays visible. */
-#crisis-benchmark {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 16px;
-  scroll-margin-top: 24px;
-}
-
-#crisis-benchmark > :first-child {
-  grid-row: 2;
-}
-
-#crisis-benchmark .thumb-wrap {
-  aspect-ratio: 19 / 9;
-}
-
-#crisis-benchmark .thumb-wrap img {
-  height: auto;
-}
-
-#crisis-benchmark .link-row {
-  margin-top: 8px;
-}
-
-#psyevo {
-  scroll-margin-top: 24px;
-}
+.publication { scroll-margin-top: 24px; }
+.publication .thumb-wrap { aspect-ratio: auto; }
+.publication .thumb-wrap img { height: auto; }
+.publication .thumb-wrap button { height: auto; }
+.publication .paper-english { display: block; font-size: .95rem; color: #50554f; margin-top: 4px; line-height: 1.4; font-weight: 550; }
+.publication .field-name { font-weight: 650; margin-inline-end: .55em; color: var(--foreground); }
+.publication ul { display: grid; gap: 7px; }
+.publication .pub-meta { min-height: 25px; }
+#crisis-benchmark .thumb-wrap img { aspect-ratio: 19 / 9; }
 
 #psyevo figcaption a,
 .image-modal figcaption a {
@@ -580,3 +566,9 @@ footer {
   margin-inline-start: 12px;
   color: inherit;
 }
+
+/* Reserve the diagram space before deferred images arrive, including deep links. */
+#psyevo figure:first-child img { aspect-ratio: 1530.456 / 705.471087; }
+#psyevo figure:nth-child(2) img { aspect-ratio: 1530.8 / 572.557844; }
+.thumb-wrap img[src*="acmmm-framework"] { aspect-ratio: 2005 / 1040; }
+.thumb-wrap img[src*="topocmamba-preview"] { aspect-ratio: 1767 / 927; }
