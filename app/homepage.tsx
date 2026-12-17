@@ -34,7 +34,7 @@ const copy = {
     bio: 'I am a master’s student in Software Engineering at the University of Science and Technology of China. I am interested in how people perceive, experience, and regulate emotions, and how emotions interact with attention, memory, and decision-making.',
     perspective: (
       <>
-        Language, facial expressions, and behavior offer <strong>observable cues</strong> to a person’s emotional and cognitive state. Electroencephalography (EEG), functional magnetic resonance imaging (fMRI), and functional near-infrared spectroscopy (fNIRS) allow us to study brain activity and investigate the <strong>neural mechanisms</strong> behind these outward expressions. I hope to bring these signals together to better understand what people feel and how they think.
+        Language, facial expressions, and behavior offer <span className="bio-term">observable cues</span> to a person’s emotional and cognitive state. Electroencephalography (EEG), functional magnetic resonance imaging (fMRI), and functional near-infrared spectroscopy (fNIRS) allow us to study brain activity and investigate the <span className="bio-term">neural mechanisms</span> behind these outward expressions. I hope to bring these signals together to better understand what people feel and how they think.
       </>
     ),
     background: 'I have combined EEG and video to detect epileptiform discharges across patients and contributed to research on personalized counseling agents. These projects deepened my interest in using AI to study emotion and cognition. For my PhD, I hope to explore affective and cognitive brain–computer interfaces, use AI to uncover how multimodal signals relate to mental states, and investigate how these interfaces could support emotion recognition, mental health assessment, and personalized interventions.',
@@ -147,7 +147,7 @@ const copy = {
     bio: '我是中国科学技术大学软件工程硕士研究生，对人类的情绪与认知很感兴趣。我希望了解人们如何感知、产生和调节情绪，以及情绪与注意、记忆、决策等认知过程之间的相互作用。',
     perspective: (
       <>
-        语言、面部表情和行为为理解人的情绪与认知状态提供了<strong>外在线索</strong>。借助脑电（EEG）、功能磁共振成像（fMRI）和功能性近红外光谱（fNIRS）等技术，我们还可以从大脑活动入手，进一步探究这些外在表现背后的<strong>神经机制</strong>。我希望结合这些多模态人体信号，更全面地理解人类的内在感受与认知过程。
+        语言、面部表情和行为为理解人的情绪与认知状态提供了<span className="bio-term">外在线索</span>。借助脑电（EEG）、功能磁共振成像（fMRI）和功能性近红外光谱（fNIRS）等技术，我们还可以从大脑活动入手，进一步探究这些外在表现背后的<span className="bio-term">神经机制</span>。我希望结合这些多模态人体信号，更全面地理解人类的内在感受与认知过程。
       </>
     ),
     background: '我曾结合脑电与视频开展跨患者癫痫样放电检测，也参与了个性化心理咨询智能体的研究。这些经历让我对人工智能辅助情绪与认知研究产生了更深的兴趣。博士阶段，我希望进一步探索情绪与认知脑机接口，利用 AI 发掘多模态信号与心理状态之间的联系，并探索脑机接口在情绪识别、心理健康评估与个性化干预中的应用。',

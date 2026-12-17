@@ -187,7 +187,18 @@ nav a {
 }
 
 .hero p + p { margin-top: 12px; }
-main[lang="zh"] .hero h2 { line-height: 1.24; }
+main[lang="zh"] .hero h2 {
+  line-height: 1.24;
+  max-width: 8.3em;
+  text-wrap: wrap;
+}
+
+main[lang="zh"] .hero p {
+  max-width: 100%;
+  text-wrap: pretty;
+}
+
+.hero .bio-term { white-space: nowrap; }
 
 .section {
   padding: 38px 0;
