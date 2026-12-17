@@ -107,7 +107,7 @@ const copy = {
       {
         title: 'Benchmarking Crisis Recognition and Dynamic Intervention in Multi-Turn Psychological Counseling',
         authors: '',
-        venue: 'Planned submission to npj Digital Medicine',
+        venue: 'Planned submission to npj Mental Health Research',
         status: 'future',
         role: '',
         image: crisisFigure.en,
@@ -215,7 +215,7 @@ const copy = {
       {
         title: '面向多轮心理咨询的危机识别与动态干预评估基准 / Benchmarking Crisis Recognition and Dynamic Intervention in Multi-Turn Psychological Counseling',
         authors: '',
-        venue: '拟投稿至 npj Digital Medicine',
+        venue: '拟投稿至 npj Mental Health Research',
         status: 'future',
         role: '',
         image: crisisFigure.zh,
