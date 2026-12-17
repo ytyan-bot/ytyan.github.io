@@ -1,5 +1,5 @@
 1:"$Sreact.fragment"
 2:I[39756,["/ytyan.github.io/_next/static/chunks/0gj~-ki9pl~km.js"],"default"]
 3:I[37457,["/ytyan.github.io/_next/static/chunks/0gj~-ki9pl~km.js"],"default"]
-:HL["/ytyan.github.io/_next/static/chunks/0mrh7c82nxmme.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ytyan.github.io/_next/static/chunks/0mrh7c82nxmme.css","precedence":"next"}],["$","script","script-0",{"src":"/ytyan.github.io/_next/static/chunks/0k6kr~ze-.qya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"geist_38d19d13-module__fYBawa__variable geist_mono_f01f0e74-module__PfXz_G__variable antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cXbAI4HQgG0IbkXzov6k5"}
+:HL["/ytyan.github.io/_next/static/chunks/0xj484523q1vb.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ytyan.github.io/_next/static/chunks/0xj484523q1vb.css","precedence":"next"}],["$","script","script-0",{"src":"/ytyan.github.io/_next/static/chunks/0k6kr~ze-.qya.js","async":true}]],["$","html",null,{"lang":"en","children":["$","body",null,{"className":"geist_38d19d13-module__fYBawa__variable geist_mono_f01f0e74-module__PfXz_G__variable antialiased","children":["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xEjO4VYWE-4lZXQflaMJ1"}

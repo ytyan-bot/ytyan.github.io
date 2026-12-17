@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[91233,["/ytyan.github.io/_next/static/chunks/0k6kr~ze-.qya.js","/ytyan.github.io/_next/static/chunks/12sb.4.22cle1.js"],"default"]
+2:I[91233,["/ytyan.github.io/_next/static/chunks/0k6kr~ze-.qya.js","/ytyan.github.io/_next/static/chunks/0vk4wcet-of53.js"],"default"]
 3:I[97367,["/ytyan.github.io/_next/static/chunks/0gj~-ki9pl~km.js"],"OutletBoundary"]
 4:"$Sreact.suspense"
-0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"lang":"zh"}],[["$","script","script-0",{"src":"/ytyan.github.io/_next/static/chunks/12sb.4.22cle1.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"cXbAI4HQgG0IbkXzov6k5"}
+0:{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"lang":"zh"}],[["$","script","script-0",{"src":"/ytyan.github.io/_next/static/chunks/0vk4wcet-of53.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"xEjO4VYWE-4lZXQflaMJ1"}
 5:null
